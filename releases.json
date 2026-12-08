@@ -1,0 +1,34 @@
+{
+  "releases": [
+    {
+      "version": "0.1.1",
+      "date": "2026-12-04",
+      "changes": {
+        "nl": [
+          "De site kijkt nu zelf elke ochtend of er een nieuwe versie is, en meldt die bij Updates.",
+          "Het inrichtscript voor een nieuwe site bewaart zijn hele verslag als je het naar een bestand schrijft."
+        ],
+        "en": [
+          "The site now checks every morning whether a new version exists, and reports it under Updates.",
+          "The setup script for a new site keeps its whole log when you write it to a file."
+        ]
+      }
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-12-02",
+      "changes": {
+        "nl": [
+          "Eerste versie van WhiskCMS: pagina's, artikelen, media, menu en homepage, met een winkel die aan of uit kan.",
+          "Meerdere gebruikers met rollen, de admin in het Nederlands en Engels, en een meertalige site voor bezoekers.",
+          "Updates: de admin meldt een nieuwe versie en de eigenaar kan hem zelf installeren."
+        ],
+        "en": [
+          "First version of WhiskCMS: pages, articles, media, menu and homepage, with a shop you can switch on or off.",
+          "Multiple users with roles, the admin in Dutch and English, and a multilingual site for visitors.",
+          "Updates: the admin reports a new version and the owner can install it."
+        ]
+      }
+    }
+  ]
+}
