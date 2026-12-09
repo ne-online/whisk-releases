@@ -1,0 +1,94 @@
+{
+  "releases": [
+    {
+      "version": "0.1.5",
+      "line": "0.1",
+      "date": "2026-12-09",
+      "changes": {
+        "nl": [
+          "Versies horen nu bij een lijn. Je site krijgt alleen updates van haar eigen lijn (0.1) aangeboden; de nieuwe lijn van WhiskCMS komt los daarvan.",
+          "De site leest het versiebestand voortaan op een nieuw adres (feed.json). Het oude adres blijft werken.",
+          "Dependabot is uit de site gehaald: die opende in de repository van een site pull requests die daar niet horen. De core houdt zijn afhankelijkheden zelf bij."
+        ],
+        "en": [
+          "Versions now belong to a line. Your site is only offered updates of its own line (0.1); the new line of WhiskCMS comes separately.",
+          "The site now reads the version file at a new address (feed.json). The old address keeps working.",
+          "Dependabot has been removed from the site: it opened pull requests in a site repository that do not belong there. The core keeps its own dependencies current."
+        ]
+      }
+    },
+    {
+      "version": "0.1.4",
+      "line": "0.1",
+      "date": "2026-12-09",
+      "changes": {
+        "nl": [
+          "Na het starten van een update toont Updates niet meer kort \"niet gelukt\": het scherm wacht op de nieuwe run bij GitHub."
+        ],
+        "en": [
+          "After starting an update, Updates no longer briefly shows \"not successful\": the screen waits for the new run on GitHub."
+        ]
+      }
+    },
+    {
+      "version": "0.1.3",
+      "line": "0.1",
+      "date": "2026-12-09",
+      "changes": {
+        "nl": [
+          "Het runbook beschrijft hoe je een site op een oude versie één keer met de hand bijwerkt."
+        ],
+        "en": [
+          "The runbook describes how to bring a site on an old version up to date by hand, once."
+        ]
+      }
+    },
+    {
+      "version": "0.1.2",
+      "line": "0.1",
+      "date": "2026-12-09",
+      "changes": {
+        "nl": [
+          "De knop Update installeren werkt nu: de update kon de nieuwe versie niet ophalen.",
+          "Bij Updates staat onder het sleutelveld hoe je de sleutel van GitHub maakt."
+        ],
+        "en": [
+          "The Install update button now works: the update could not fetch the new version.",
+          "Under Updates, the key field now explains how to make the GitHub key."
+        ]
+      }
+    },
+    {
+      "version": "0.1.1",
+      "line": "0.1",
+      "date": "2026-12-04",
+      "changes": {
+        "nl": [
+          "De site kijkt nu zelf elke ochtend of er een nieuwe versie is, en meldt die bij Updates.",
+          "Het inrichtscript voor een nieuwe site bewaart zijn hele verslag als je het naar een bestand schrijft."
+        ],
+        "en": [
+          "The site now checks every morning whether a new version exists, and reports it under Updates.",
+          "The setup script for a new site keeps its whole log when you write it to a file."
+        ]
+      }
+    },
+    {
+      "version": "0.1.0",
+      "line": "0.1",
+      "date": "2026-12-02",
+      "changes": {
+        "nl": [
+          "Eerste versie van WhiskCMS: pagina's, artikelen, media, menu en homepage, met een winkel die aan of uit kan.",
+          "Meerdere gebruikers met rollen, de admin in het Nederlands en Engels, en een meertalige site voor bezoekers.",
+          "Updates: de admin meldt een nieuwe versie en de eigenaar kan hem zelf installeren."
+        ],
+        "en": [
+          "First version of WhiskCMS: pages, articles, media, menu and homepage, with a shop you can switch on or off.",
+          "Multiple users with roles, the admin in Dutch and English, and a multilingual site for visitors.",
+          "Updates: the admin reports a new version and the owner can install it."
+        ]
+      }
+    }
+  ]
+}

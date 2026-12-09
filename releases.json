@@ -1,7 +1,25 @@
 {
   "releases": [
     {
+      "version": "0.1.5",
+      "line": "0.1",
+      "date": "2026-12-09",
+      "changes": {
+        "nl": [
+          "Versies horen nu bij een lijn. Je site krijgt alleen updates van haar eigen lijn (0.1) aangeboden; de nieuwe lijn van WhiskCMS komt los daarvan.",
+          "De site leest het versiebestand voortaan op een nieuw adres (feed.json). Het oude adres blijft werken.",
+          "Dependabot is uit de site gehaald: die opende in de repository van een site pull requests die daar niet horen. De core houdt zijn afhankelijkheden zelf bij."
+        ],
+        "en": [
+          "Versions now belong to a line. Your site is only offered updates of its own line (0.1); the new line of WhiskCMS comes separately.",
+          "The site now reads the version file at a new address (feed.json). The old address keeps working.",
+          "Dependabot has been removed from the site: it opened pull requests in a site repository that do not belong there. The core keeps its own dependencies current."
+        ]
+      }
+    },
+    {
       "version": "0.1.4",
+      "line": "0.1",
       "date": "2026-12-09",
       "changes": {
         "nl": [
@@ -14,6 +32,7 @@
     },
     {
       "version": "0.1.3",
+      "line": "0.1",
       "date": "2026-12-09",
       "changes": {
         "nl": [
@@ -26,6 +45,7 @@
     },
     {
       "version": "0.1.2",
+      "line": "0.1",
       "date": "2026-12-09",
       "changes": {
         "nl": [
@@ -40,6 +60,7 @@
     },
     {
       "version": "0.1.1",
+      "line": "0.1",
       "date": "2026-12-04",
       "changes": {
         "nl": [
@@ -54,6 +75,7 @@
     },
     {
       "version": "0.1.0",
+      "line": "0.1",
       "date": "2026-12-02",
       "changes": {
         "nl": [
