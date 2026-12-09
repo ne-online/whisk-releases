@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "0.1.4",
+      "date": "2026-12-09",
+      "changes": {
+        "nl": [
+          "Na het starten van een update toont Updates niet meer kort \"niet gelukt\": het scherm wacht op de nieuwe run bij GitHub."
+        ],
+        "en": [
+          "After starting an update, Updates no longer briefly shows \"not successful\": the screen waits for the new run on GitHub."
+        ]
+      }
+    },
+    {
       "version": "0.1.3",
       "date": "2026-12-09",
       "changes": {
