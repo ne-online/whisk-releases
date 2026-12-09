@@ -1,6 +1,20 @@
 {
   "releases": [
     {
+      "version": "0.1.2",
+      "date": "2026-12-09",
+      "changes": {
+        "nl": [
+          "De knop Update installeren werkt nu: de update kon de nieuwe versie niet ophalen.",
+          "Bij Updates staat onder het sleutelveld hoe je de sleutel van GitHub maakt."
+        ],
+        "en": [
+          "The Install update button now works: the update could not fetch the new version.",
+          "Under Updates, the key field now explains how to make the GitHub key."
+        ]
+      }
+    },
+    {
       "version": "0.1.1",
       "date": "2026-12-04",
       "changes": {
