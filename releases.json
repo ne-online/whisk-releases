@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "version": "0.1.3",
+      "date": "2026-12-09",
+      "changes": {
+        "nl": [
+          "Het runbook beschrijft hoe je een site op een oude versie één keer met de hand bijwerkt."
+        ],
+        "en": [
+          "The runbook describes how to bring a site on an old version up to date by hand, once."
+        ]
+      }
+    },
+    {
       "version": "0.1.2",
       "date": "2026-12-09",
       "changes": {
