@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "0.2.0-alpha.9",
+      "line": "0.2",
+      "date": "2026-12-10",
+      "changes": {
+        "nl": [
+          "Updates werkt nu voor een site op het pakket: de knop \"Update installeren\" zet de nieuwe versie in je repository, Cloudflare bouwt de site opnieuw.",
+          "Na een update werkt de admin de database zelf bij, bij het eerste bezoek.",
+          "Updates toont de echte versie van WhiskCMS waarop je site draait, en controleert zelf op een nieuwe versie als je de pagina opent."
+        ],
+        "en": [
+          "Updates now works for a site on the package: the \"Install update\" button puts the new version in your repository and Cloudflare rebuilds the site.",
+          "After an update the admin updates the database itself, on the first visit.",
+          "Updates shows the actual WhiskCMS version your site runs on, and checks for a new version itself when you open the page."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-y5jGe/Nb4DDP+SSQyREiXD5FnbJkWdf+SWHkBHlQ9LkZs0Y4lkGF3i/c6m1pEArx4Qg7ZcyKiQyPwOSoukjvkw==",
+        "shasum": "401c675e876eff71ed63d0211f7a97382ab5088c"
+      }
+    },
+    {
       "version": "0.1.5",
       "line": "0.1",
       "date": "2026-12-09",
