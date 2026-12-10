@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "0.2.0-alpha.10",
+      "line": "0.2",
+      "date": "2026-12-10",
+      "changes": {
+        "nl": [
+          "Een nieuwe versie van WhiskCMS verschijnt nu vanzelf als melding in de admin: de admin kijkt op de achtergrond, zonder dat je eerst Updates hoeft te openen."
+        ],
+        "en": [
+          "A new version of WhiskCMS now shows up as a notice in the admin by itself: the admin checks in the background, without you opening Updates first."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-vGETFfvHkbJOJQFN6V68R+wiaqdIzPMgicRQbSefdYCD+0zt34bbxBBgZaEenkhFjvmj/DvU9aXVpuZG6f9Vtw==",
+        "shasum": "d067fcbe1941142d08c4abb3cc50540dd3aa9199"
+      }
+    },
+    {
       "version": "0.2.0-alpha.9",
       "line": "0.2",
       "date": "2026-12-10",
