@@ -1,6 +1,25 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.8",
+      "line": "0.2",
+      "date": "2026-12-11",
+      "changes": {
+        "nl": [
+          "Admin → Robots: per AI-crawler aan of uit (antwoorden met bron en training apart), eigen Allow/Disallow-regels met controle, /admin altijd dicht en de sitemap er vanzelf onder. Bewaart src/data/robots.json en public/robots.txt in één commit; aan met content.robots in whisk.site.ts.",
+          "llms.txt voor sites zonder eigen: naam en samenvatting uit Organisatie, een eigen inleiding uit Admin → llms.txt en per collectie de pagina's die live zijn en geïndexeerd mogen worden. Aan met whisk({ llms: true }) en content.llms."
+        ],
+        "en": [
+          "Admin → Robots: each AI crawler on or off (cited answers and training apart), own Allow/Disallow rules with checks, /admin always closed and the sitemap added by itself. Saves src/data/robots.json and public/robots.txt in one commit; on with content.robots in whisk.site.ts.",
+          "llms.txt for sites without their own: name and summary from Organisation, an own introduction from Admin → llms.txt and per collection the pages that are live and may be indexed. On with whisk({ llms: true }) and content.llms."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-dWbXifhUkVO077vgQsJVm9+Eg78lYzjtCKjGPyvrWQGy/cFJyVLW6/taz+G90ogNGmJcDjSR9rsmFELkgKjcsw==",
+        "shasum": "a36f1d7d49cd93a6826d4ee5403fc922432d7e0d"
+      }
+    },
+    {
       "version": "1.1.0-alpha.7",
       "line": "0.2",
       "date": "2026-12-11",
