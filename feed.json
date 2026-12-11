@@ -1,6 +1,25 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.4",
+      "line": "0.2",
+      "date": "2026-12-11",
+      "changes": {
+        "nl": [
+          "Controles naast een item, met groene en oranje bolletjes die meelopen terwijl je typt: lengte van titel en beschrijving in Google, het focuszoekwoord, het beeld, aanbevolen velden, het aantal woorden, koppen en links naar pagina’s van de site. Een collectie zet ze aan met seo in whisk.site.ts.",
+          "Een voorbeeld van het item in Google, en een melding \"Niet opgeslagen wijzigingen\" die ook waarschuwt als je de pagina verlaat."
+        ],
+        "en": [
+          "Checks next to an item, with green and orange dots that follow as you type: length of the title and description in Google, the focus keyword, the image, recommended fields, the word count, headings and links to pages of the site. A collection turns them on with seo in whisk.site.ts.",
+          "A preview of the item in Google, and an \"Unsaved changes\" note that also warns when you leave the page."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-1+k6mvnuDHZRkQvyZmtV79tWGPJU/AxEJgTc2NkOcD8aLp086hgfzyPIEDfKhVNSiBuqx9K31SOeGQP4vxteKg==",
+        "shasum": "608beba7c694adaf91d522a9314cf82f6e77abed"
+      }
+    },
+    {
       "version": "1.1.0-alpha.3",
       "line": "0.2",
       "date": "2026-12-11",
