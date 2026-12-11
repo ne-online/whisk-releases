@@ -1,6 +1,25 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.2",
+      "line": "0.2",
+      "date": "2026-12-11",
+      "changes": {
+        "nl": [
+          "Redirects in de admin (Vindbaarheid → Redirects): het _redirects-bestand van de site bekijken, doorzoeken en wijzigen, of een lijst plakken (ook een CSV uit Rank Math of Yoast). Ketens en lussen worden voorkomen, en adressen die nooit mogen doorverwijzen worden geweigerd.",
+          "Krijgt een live item een nieuw adres, dan verwijst het oude adres vanzelf door (301), in dezelfde commit. Bij het verwijderen van een live item kun je een adres opgeven waar het naartoe verwijst."
+        ],
+        "en": [
+          "Redirects in the admin (Findability → Redirects): view, search and change the site's _redirects file, or paste a list (also a CSV from Rank Math or Yoast). Chains and loops are prevented, and addresses that may never redirect are refused.",
+          "When a live item gets a new address, the old address redirects by itself (301), in the same commit. When deleting a live item you can give an address it redirects to."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-b5LiSCkU9giEk21gx0XU/osObFYu5VLLx2cy60PMphVf+EfxXt9QnTMUIQeOUbCEnpdUIhT+Uic8sJn+eM/6MQ==",
+        "shasum": "93ece9969e3f0f62f226797bbafffb10350023d6"
+      }
+    },
+    {
       "version": "1.1.0-alpha.1",
       "line": "0.2",
       "date": "2026-12-11",
