@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.11",
+      "line": "0.2",
+      "date": "2026-12-11",
+      "changes": {
+        "nl": [
+          "Een snellere admin: de bestandsboom van de repository wordt één keer per scherm opgehaald, de teksten in delen tegelijk, en de teksten staan ook in D1 (tabel blob_cache), zodat een Worker die net gestart is ze niet opnieuw uit GitHub haalt. De artikellijst en het bewerkscherm gingen in de meting van ruim 5 naar 0,8 seconde."
+        ],
+        "en": [
+          "A faster admin: the repository's file tree is fetched once per screen, the texts in batches at the same time, and the texts are also kept in D1 (table blob_cache), so a Worker that just started does not fetch them from GitHub again. The article list and the edit screen went from over 5 to 0.8 seconds in the measurement."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-zwXMF+pTnY17tSSHbzw32gLlPUCXBwZwVOcAW9xon5Fol8lET0sq7gtT6e/QOKsBVKoQhKrim6XcGWUZy9HBdQ==",
+        "shasum": "c5b501a8e5d49befa352dc7ecb60c36bcf7194b1"
+      }
+    },
+    {
       "version": "1.1.0-alpha.10",
       "line": "0.2",
       "date": "2026-12-11",
