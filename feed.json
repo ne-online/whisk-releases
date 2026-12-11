@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "1.0.1",
+      "line": "0.2",
+      "date": "2026-12-11",
+      "changes": {
+        "nl": [
+          "Opslag van de inhoud staat nu onder Instellingen, als tabblad naast E-mail en Botbescherming, en niet meer in het menu bij de inhoud."
+        ],
+        "en": [
+          "Content storage now sits under Settings, as a tab next to E-mail and Bot protection, and no longer in the menu with the content."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-MEqTcgNnH9XP7eTe4Gau1KvTXoC346BMLIbNsU2MsGeNXaz+eUcPwlGM8v/+vQLl/BpiyYKRdUHn/rdm0Yj0/w==",
+        "shasum": "098aebed97efa290e4fd81efb755387ecec6cdf9"
+      }
+    },
+    {
       "version": "1.0.0",
       "line": "0.2",
       "date": "2026-12-10",
