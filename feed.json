@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.5",
+      "line": "0.2",
+      "date": "2026-12-11",
+      "changes": {
+        "nl": [
+          "Een mediabibliotheek (Admin → Media): alle beelden met hun centrale beschrijving en waar ze gebruikt worden. Uploaden (meerdere tegelijk), vervangen, hernoemen en verwijderen, elk in één commit die ook de items aanpast.",
+          "Een centrale beschrijving per beeld (media.json); een item kan een eigen beschrijving geven, anders geldt de centrale. Voor de site: centralAlt() en remarkCentralAlt() uit @whisk/cms/media/alt.",
+          "Een knop Beeld in de teksteditor om een beeld uit de bibliotheek in de tekst te zetten."
+        ],
+        "en": [
+          "A media library (Admin → Media): every image with its central description and where it is used. Upload (several at once), replace, rename and remove, each in one commit that also updates the items.",
+          "A central description per image (media.json); an item may give its own, otherwise the central one applies. For the site: centralAlt() and remarkCentralAlt() from @whisk/cms/media/alt.",
+          "An Image button in the text editor to put an image from the library in the text."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-D2FF5yoVdRmTA6P0P9xuNg3iggkekpJT+UzNm5H5gI6bHHMi6PLEiGlpwUEpJ5ueOzSL6KDfyUdPdFm+0lOhYw==",
+        "shasum": "4589bf6b381988216a3ac5a7d34ecf31d570af37"
+      }
+    },
+    {
       "version": "1.1.0-alpha.4",
       "line": "0.2",
       "date": "2026-12-11",
