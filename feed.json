@@ -1,6 +1,25 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.10",
+      "line": "0.2",
+      "date": "2026-12-11",
+      "changes": {
+        "nl": [
+          "404-fouten in de klassieke starter: de Worker telt elke 404, Admin → 404-fouten toont ze met een voorgesteld doel, en Redirects opent ingevuld. Een redirect werkt daar meteen.",
+          "Het scherm 404-fouten is één onderdeel van het pakket (NotFoundScreen) dat elke admin gebruikt, en leest de inhoud alleen als er 404's zijn."
+        ],
+        "en": [
+          "404 errors in the classic starter: the Worker counts every 404, Admin → 404 errors shows them with a suggested target, and Redirects opens filled in. A redirect works there at once.",
+          "The 404 errors screen is one part of the package (NotFoundScreen) that every admin uses, and reads the content only when there are 404s."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-e8YoLB+j+CAR+ev9UzGhCSRyJZYeT2+ulfRBvi11SSCpn3o0/2a0hX3sl5vNUc4QpraMmOZFtQ5kN1MCeHxcXQ==",
+        "shasum": "82865e9d8ad5c1b213898c1b3fc4c15be3bbbd00"
+      }
+    },
+    {
       "version": "1.1.0-alpha.9",
       "line": "0.2",
       "date": "2026-12-11",
