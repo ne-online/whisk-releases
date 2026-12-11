@@ -1,6 +1,25 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.1",
+      "line": "0.2",
+      "date": "2026-12-11",
+      "changes": {
+        "nl": [
+          "Het formulier van een item kan in groepen, die ingeklapt kunnen beginnen, met rechts een zijpaneel met de status, opslaan en een link naar de pagina op de site.",
+          "Indexering per pagina: niet in Google (noindex), links niet volgen (nofollow), een eigen canonical en de overige robots-regels. De lijst toont welke pagina's niet in Google staan, en de sitemap laat ze weg."
+        ],
+        "en": [
+          "The form of an item can come in groups, which can start folded, with a side panel on the right with the status, saving and a link to the page on the site.",
+          "Indexing per page: not in Google (noindex), do not follow links (nofollow), an own canonical and the other robots rules. The list shows which pages are not in Google, and the sitemap leaves them out."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-5Dk57RBJgDSL6oyAngtVu8UqBTEJiidd54pKWVxXJe4SMpBuNng46jV3ODngjJ3i1FfcIj/jGy54Tc58IQnVYg==",
+        "shasum": "a58261ae749a411438eb25f225d81af43b9940ee"
+      }
+    },
+    {
       "version": "1.0.1",
       "line": "0.2",
       "date": "2026-12-11",
