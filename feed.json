@@ -1,6 +1,25 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.3",
+      "line": "0.2",
+      "date": "2026-12-11",
+      "changes": {
+        "nl": [
+          "Een teksteditor voor de tekst van een item: koppen, vet, cursief, lijsten, citaten, links en tabellen, met een woordenteller. De tekst blijft Markdown in de repository; een knop toont de Markdown zelf.",
+          "Blokken van de site ([blok: …]) staan als label in de editor en komen ongeschonden terug. Alleen een echte wijziging wordt opgeslagen; een tekst met HTML opent in het gewone tekstvak."
+        ],
+        "en": [
+          "A text editor for an item's text: headings, bold, italic, lists, quotes, links and tables, with a word count. The text stays Markdown in the repository; a button shows the Markdown itself.",
+          "A site's own blocks ([blok: …]) show as a label in the editor and come back unchanged. Only a real change is saved; a text with HTML opens in the plain text field."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-8rF9OqA3TsqkivzPQ2Wgn23T41MzeScXXj9szmoD+cqH7H55IcCKt81f9vCNCf8fO0PcsR5dONKZ84USGNC0NQ==",
+        "shasum": "92fd50678af599e804be6176ed42b6b845f987e2"
+      }
+    },
+    {
       "version": "1.1.0-alpha.2",
       "line": "0.2",
       "date": "2026-12-11",
