@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.6",
+      "line": "0.2",
+      "date": "2026-12-11",
+      "changes": {
+        "nl": [
+          "Beelden in de lopende tekst krijgen de centrale beschrijving ook met Sätteri, de Markdown-processor van Astro 7: geef de beschrijvingen mee met whisk({ media: { folder, descriptions } })."
+        ],
+        "en": [
+          "Images in the running text get the central description with Sätteri too, the Markdown processor of Astro 7: pass the descriptions with whisk({ media: { folder, descriptions } })."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-HwhTlzr7Mx9zbroD97rOOtYMBaWFvyAEExdH3rZfuFa6W8w2TIv5+S8hU/kOCE820x8HAMRFexOY1UKRJAW2Tg==",
+        "shasum": "8a6b1117ff8630fe9d7449b20a55e676e390fb29"
+      }
+    },
+    {
       "version": "1.1.0-alpha.5",
       "line": "0.2",
       "date": "2026-12-11",
