@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.9",
+      "line": "0.2",
+      "date": "2026-12-11",
+      "changes": {
+        "nl": [
+          "404-fouten: de Worker-ingang @whisk/cms/worker telt elk adres dat 404 geeft, apart voor mensen en bots, met de pagina die ernaar linkte. Geen IP, browser of querystring; scannerverzoeken tellen niet mee. Aan met \"main\": \"@whisk/cms/worker\" in wrangler.jsonc.",
+          "Admin → 404-fouten: per adres een voorgesteld doel en een knop die Redirects ingevuld opent; adressen met een redirect staan als opgelost. Aan met content.notFound in whisk.site.ts.",
+          "Redirects kent nu ook de vaste pagina's van de site en waarschuwt daar niet meer voor."
+        ],
+        "en": [
+          "404 errors: the Worker entry @whisk/cms/worker counts every address that answers 404, people and bots apart, with the page that linked to it. No IP, browser or query string; scanner requests do not count. On with \"main\": \"@whisk/cms/worker\" in wrangler.jsonc.",
+          "Admin → 404 errors: a suggested target per address and a button that opens Redirects filled in; addresses with a redirect show as solved. On with content.notFound in whisk.site.ts.",
+          "Redirects now knows the site's fixed pages too and no longer warns about them."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-Czkj2Z4e2vb8fH5PyS++8OqtfbA+WxETgo5CSvN4itHETCCbqGX3BggWFi3/OCNwNVNIC/CYs6GHvpxLTfv6xg==",
+        "shasum": "d509c0268ed16daf44e7b25921e188a65d32ccea"
+      }
+    },
+    {
       "version": "1.1.0-alpha.8",
       "line": "0.2",
       "date": "2026-12-11",
