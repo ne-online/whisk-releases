@@ -1,6 +1,25 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.7",
+      "line": "0.2",
+      "date": "2026-12-11",
+      "changes": {
+        "nl": [
+          "Admin → Organisatie: wie de site publiceert (organisatie, lokaal bedrijf of persoon), met contact, adres, KvK, openingstijden, profielen elders (sameAs) en onderwerpen. Opgeslagen als src/data/organisatie.json; aan met content.organization in whisk.site.ts.",
+          "SeoHead: title, description, canonical, robots, Open Graph, X-kaart en één JSON-LD-graaf met de organisatie, de website en de eigen knopen van de pagina."
+        ],
+        "en": [
+          "Admin → Organisation: who publishes the site (organisation, local business or person), with contact, address, Chamber of Commerce number, opening hours, profiles elsewhere (sameAs) and topics. Saved as src/data/organisatie.json; on with content.organization in whisk.site.ts.",
+          "SeoHead: title, description, canonical, robots, Open Graph, X card and one JSON-LD graph with the organisation, the website and the page’s own nodes."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-4M2VNidMGibBo9QKmtdyXAbk/22ax4Wt5Ichc0kFcTIuUp+R5CXhFSt47p8HPYivkV4Dg+6nokdcHufD/29Idw==",
+        "shasum": "959c56c72144abf233a782f182fb3b69e2610a1d"
+      }
+    },
+    {
       "version": "1.1.0-alpha.6",
       "line": "0.2",
       "date": "2026-12-11",
