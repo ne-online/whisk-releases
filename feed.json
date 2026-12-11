@@ -1,6 +1,29 @@
 {
   "releases": [
     {
+      "version": "1.0.0",
+      "line": "0.2",
+      "date": "2026-12-10",
+      "changes": {
+        "nl": [
+          "WhiskCMS 1.0: de eerste vaste versie van het pakket.",
+          "Inhoud in Markdown in je eigen repository, bewerkt in de admin en opgeslagen als commit, met beelden, verwijzingen, statussen en een recht om te publiceren.",
+          "Instellingen voor e-mail, botbescherming en beelden met AI.",
+          "Updates installeer je met één knop; de database werkt de admin daarna zelf bij."
+        ],
+        "en": [
+          "WhiskCMS 1.0: the first stable version of the package.",
+          "Content as Markdown in your own repository, edited in the admin and saved as commits, with images, references, statuses and a right to publish.",
+          "Settings for e-mail, bot protection and images with AI.",
+          "Updates install with one button; the admin then updates the database itself."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-Z/fwqo0+O3ZVRUHMeRTSUuDIELA4UO8+vCkCZvkXVSm8zmo9critXwcSSDLU12xg+l0mlN0DZlNhzguF2FxTHA==",
+        "shasum": "3b29d8936679dd14a210cf9ed8e0d24d4fb8a5bf"
+      }
+    },
+    {
       "version": "0.2.0-alpha.10",
       "line": "0.2",
       "date": "2026-12-10",
