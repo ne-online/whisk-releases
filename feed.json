@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.13",
+      "line": "0.2",
+      "date": "2026-12-16",
+      "changes": {
+        "nl": [
+          "Popups als module: een korte tekst met een knop naar een pagina, die een bezoeker ziet na een aantal seconden, na een deel scrollen of als hij de pagina wil verlaten. Weggeklikt blijft hij een aantal dagen weg; er staat er hooguit één aan. Een site zet hem aan met popups: {} in whisk.site.ts en <Popups /> in de layout; de kleuren volgen de site via CSS-variabelen."
+        ],
+        "en": [
+          "Popups as a module: a short text with a button to a page, which a visitor sees after some seconds, after scrolling part of the page or when leaving the page. Once closed it stays away for some days; at most one is on. A site turns it on with popups: {} in whisk.site.ts and <Popups /> in its layout; the colours follow the site through CSS variables."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-XqY5nvT9RIPfjk3Apj5Sjhp6md2rQh5fLhOO6gcvzUe/8/RMz2wL9ew7ZE0Ozxpr/tS9zc2p36GOcO7xdPOuqg==",
+        "shasum": "5f91b11c06540393bad233707768b5ed52c3fec0"
+      }
+    },
+    {
       "version": "1.1.0-alpha.12",
       "line": "0.2",
       "date": "2026-12-16",
