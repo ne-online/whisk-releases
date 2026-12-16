@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.14",
+      "line": "0.2",
+      "date": "2026-12-16",
+      "changes": {
+        "nl": [
+          "whisk-cms init zet de Worker-ingang van het pakket (@whisk/cms/worker) in wrangler.jsonc en de module 404-fouten in whisk.site.ts, zodat een nieuw project de 404-fouten meteen telt. Een bestaande adapter-ingang wordt omgezet. Nieuw: de startgids docs/nieuw-project.md."
+        ],
+        "en": [
+          "whisk-cms init writes the package Worker entry (@whisk/cms/worker) in wrangler.jsonc and the 404 errors module in whisk.site.ts, so a new project counts 404s from the start. An existing adapter entry is moved over. New: the start guide docs/nieuw-project.md."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-iJDYcp900Mfv4cmyryGQZcSHNqc9Uebep1x/sRSy59bnUHdHthowzecvsWCP/jqCq/ax4l22J9nXTM9/61/9fA==",
+        "shasum": "8e87aa95c535897898fe3185551b5ed49d871c9e"
+      }
+    },
+    {
       "version": "1.1.0-alpha.13",
       "line": "0.2",
       "date": "2026-12-16",
