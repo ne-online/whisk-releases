@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.12",
+      "line": "0.2",
+      "date": "2026-12-16",
+      "changes": {
+        "nl": [
+          "Modules aan en uit: onder Instellingen → Modules zet de eigenaar Redirects, 404-fouten, Organisatie, Robots, llms.txt, Media en AI-beelden aan of uit, meteen en zonder build. Een module die uit staat, verdwijnt uit het menu en wat ze vanzelf doet stopt; wat ze in de repository zette, blijft staan. Alles staat standaard aan."
+        ],
+        "en": [
+          "Modules on and off: at Settings → Modules the owner switches Redirects, 404 errors, Organisation, Robots, llms.txt, Media and AI images on or off, at once and without a build. A module that is off leaves the menu and what it does by itself stops; what it put into the repository stays. Everything is on by default."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-HXzti1NjVF5pPb1lTau/AgVLE/7qMWDctQWqNT228uKgLFRxe+1bnKdMcPh06QvD3EoVVpQ1pREysxcBDdMdVg==",
+        "shasum": "9bd8102b7232d6d3b74bf9fe021323b93621507f"
+      }
+    },
+    {
       "version": "1.1.0-alpha.11",
       "line": "0.2",
       "date": "2026-12-11",
