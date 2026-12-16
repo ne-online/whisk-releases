@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.15",
+      "line": "0.2",
+      "date": "2026-12-16",
+      "changes": {
+        "nl": [
+          "Nieuwe module Topbalk: één regel boven de pagina's, met vet en een link, in de kleuren van de site of eigen kleuren, overal of op gekozen pagina's, altijd of van en tot, vast of meescrollend en wegklikbaar. Bij meer balken wint de hoogste voorrang. Zet content.topBar: {} in whisk.site.ts en <TopBar /> als eerste in de body; aan en uit bij Instellingen → Modules."
+        ],
+        "en": [
+          "New module Top bar: one line above the pages, with bold text and a link, in the site's colours or its own, everywhere or on chosen pages, always or from and until, sticky or scrolling and closable. With more bars, the highest priority wins. Set content.topBar: {} in whisk.site.ts and <TopBar /> first in the body; on and off at Settings → Modules."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-xKeFlH4fSzMB0zJ4yrXCzMhbphXFpJJ7eLod/o9pacJouM+vw8mPHrtMuMV02CawjlEPIPpR18qnVFQ9ayGQ6g==",
+        "shasum": "a73dc0bc051d05dcfc245f207ed070a4791de212"
+      }
+    },
+    {
       "version": "1.1.0-alpha.14",
       "line": "0.2",
       "date": "2026-12-16",
