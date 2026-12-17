@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "1.1.0-alpha.16",
+      "line": "0.2",
+      "date": "2026-12-17",
+      "changes": {
+        "nl": [
+          "Nieuwe module Contactformulier: <ContactForm /> op de contactpagina (die statisch mag blijven) mailt berichten naar het adres bij Admin → Contactformulier, met een verborgen veld en Turnstile tegen spam en een knop voor een proefbericht. Zet content.contact: {} in whisk.site.ts.",
+          "Nieuwe module Cookiebanner: <Consent /> aan het eind van de body vraagt toestemming voor de Tag Manager-container bij Admin → Cookiebanner; zonder keuze laadt er niets. Met Google Consent Mode v2, een link om de keuze te wijzigen en tellingen van wat bezoekers kiezen, zonder bots. Zet content.consent: {} in whisk.site.ts.",
+          "Topbalk, popups, contactformulier en cookiebanner gebruiken het adres van hun endpoint zoals de site haar adressen schrijft (met een slash aan het eind waar nodig): geen doorverwijzing meer per pagina."
+        ],
+        "en": [
+          "New module Contact form: <ContactForm /> on the contact page (which may stay static) mails messages to the address set at Admin → Contact form, with a hidden field and Turnstile against spam and a button for a test message. Set content.contact: {} in whisk.site.ts.",
+          "New module Cookie banner: <Consent /> at the end of the body asks permission for the Tag Manager container set at Admin → Cookie banner; without a choice nothing loads. With Google Consent Mode v2, a link to change the choice and counts of what visitors choose, without bots. Set content.consent: {} in whisk.site.ts.",
+          "Top bar, popups, contact form and cookie banner call their endpoint the way the site writes its URLs (with a trailing slash where needed): no more redirect per page."
+        ]
+      },
+      "package": {
+        "integrity": "sha512-WmAhHyRUD17Fm96nkuT2gxLr8+7Mwa7XIqujpGAd9v7J6y71+M48hCn7/8aM5dzQWi16/lS933f9B7FUgxUGag==",
+        "shasum": "bd511d314adb0194e006c64afe98e13b9fb6949e"
+      }
+    },
+    {
       "version": "1.1.0-alpha.15",
       "line": "0.2",
       "date": "2026-12-16",
